@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Contatos: caderno de endereços com lombada, abas coloridas e a silhueta (desenho próprio do Pomar OS) -->
+  <defs>
+    <linearGradient id="capa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c99b6d"/><stop offset="1" stop-color="#a87648"/></linearGradient>
+    <linearGradient id="folha" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eeeef2"/></linearGradient>
+    <linearGradient id="pessoa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9bfca"/><stop offset="1" stop-color="#8e95a3"/></linearGradient>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-opacity="0.25"/></filter>
+  </defs>
+  <rect x="12" y="10" width="102" height="108" rx="22" fill="url(#capa)" filter="url(#s)"/>
+  <rect x="12" y="10" width="20" height="108" rx="10" fill="#8f6038" opacity="0.55"/>
+  <rect x="104" y="24" width="12" height="16" rx="4" fill="#ff453a"/>
+  <rect x="104" y="44" width="12" height="16" rx="4" fill="#ffd60a"/>
+  <rect x="104" y="64" width="12" height="16" rx="4" fill="#30d158"/>
+  <rect x="104" y="84" width="12" height="16" rx="4" fill="#0a84ff"/>
+  <rect x="32" y="18" width="74" height="92" rx="12" fill="url(#folha)"/>
+  <circle cx="69" cy="54" r="15" fill="url(#pessoa)"/>
+  <path d="M43 96 C43 74 95 74 95 96 Z" fill="url(#pessoa)"/>
+</svg>

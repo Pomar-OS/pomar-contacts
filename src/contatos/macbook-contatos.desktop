@@ -1,0 +1,29 @@
+[Desktop Entry]
+Type=Application
+Name=Contatos
+X-Pomar-Nome=contatos
+X-Pomar-Name[en]={contatos.en}
+Name[en]=Contacts
+GenericName=Agenda de Contatos
+GenericName[en]=Address Book
+Comment=Nomes, telefones, e-mails, endereços e aniversários, em arquivos vCard
+Comment[en]=Names, phone numbers, e-mail, addresses and birthdays, stored as vCard files
+Exec=macbook-contatos %F
+Icon=macbook-contatos
+Terminal=false
+Categories=Office;ContactManagement;Qt;
+MimeType=text/vcard;text/x-vcard;text/directory;
+Keywords=contatos;contacts;agenda;endereços;telefone;e-mail;vcard;vcf;aniversário;
+StartupWMClass=macbook-contatos
+StartupNotify=true
+Actions=novo;aniversarios;
+
+[Desktop Action novo]
+Name=Novo Contato
+Name[en]=New Contact
+Exec=macbook-contatos --novo
+
+[Desktop Action aniversarios]
+Name=Aniversários
+Name[en]=Birthdays
+Exec=macbook-contatos --aniversarios
